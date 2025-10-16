@@ -1,0 +1,38 @@
+/* Звичний комент */
+/* //Неправильний тег */
+/* ?Цікавинки,увага */
+/* !Теж увага */
+/* todo Помилка */
+/* *Цікавинки */
+@import "./base/resset";
+
+@import "./utils/variables";
+
+@import "./base/common";
+
+@import "./utils/placeholders";
+
+@import "./utils/mixin";
+
+@import "./components/contaiers";
+
+@import "./layout/header";
+
+@import "./layout/hero";
+
+@import "./layout/features";
+
+@import "./layout/.what-we-do";
+
+@import "./layout/main-section";
+
+@import "./layout/projekt-s";
+
+@import "./layout/team";
+
+@import "./layout/social";
+
+@import "./layout/footer";
+
+@import "./layout/modal";
+

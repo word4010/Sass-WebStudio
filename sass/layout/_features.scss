@@ -1,0 +1,53 @@
+
+.features-section {
+  background-color: $white-color ;
+}
+
+.features-list {
+  display: flex;
+  gap: 30px;
+}
+
+.features-item {
+  flex-basis: calc((100% - 90px) / 4);
+}
+
+.features-item::before {
+  display: block;
+  content: "";
+  width: 270px;
+  height: 120px;
+  background-color: $light-bg-color;
+  margin-bottom: 30px;
+  background-image: url("../img/antenna.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.features-item:nth-child(2)::before {
+  background-image: url("../img/clock.svg");
+}
+
+.features-item:nth-child(3)::before {
+  background-image: url("../img/diagram.svg");
+}
+
+.features-item:nth-child(4)::before {
+  background-image: url("../img/astronaut.svg");
+}
+
+.features-title {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.14;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.features-text {
+  font-size: 14px;
+  line-height: 1.71;
+  letter-spacing: 0.03em;
+  color: $secondary-text-color ;
+}
