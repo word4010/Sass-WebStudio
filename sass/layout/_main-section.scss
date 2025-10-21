@@ -10,6 +10,7 @@
   margin-bottom: 20px;
 }
 
+
 .main_nav_button {
   background-color: #f0f0f0;
   color: #333;
@@ -26,6 +27,11 @@
   background-color: $accent-color;
   transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+.current-accent-btn{
+  background-color: $accent-color;
+}
+
 
 .main_list {
   display: grid;

@@ -426,6 +426,10 @@ img {
   transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+.current-accent-btn {
+  background-color: #2196f3;
+}
+
 .main_list {
   display: -ms-grid;
   display: grid;
