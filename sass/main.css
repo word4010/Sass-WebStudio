@@ -429,7 +429,7 @@ img {
 .main_list {
   display: -ms-grid;
   display: grid;
-  -ms-grid-columns: (1fr)[3];
+  /* -ms-grid-columns: (1fr)[3]; */
       grid-template-columns: repeat(3, 1fr);
   gap: 30px;
   list-style: none;
@@ -439,14 +439,14 @@ img {
 
 @media (max-width: 1023px) {
   .main_list {
-    -ms-grid-columns: (1fr)[2];
+    /* -ms-grid-columns: (1fr)[2]; */
         grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 639px) {
   .main_list {
-    -ms-grid-columns: (1fr)[1];
+    /* -ms-grid-columns: (1fr)[1]; */
         grid-template-columns: repeat(1, 1fr);
   }
 }

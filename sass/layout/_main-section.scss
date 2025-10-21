@@ -36,14 +36,14 @@
   margin: 0;
 }
 
-@media (max-width: 1023px) {
-  .main_list {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
+// @media (max-width: 1023px) {
+//   .main_list {
+//     grid-template-columns: repeat(2, 1fr);
+//   }
+// }
 
-@media (max-width: 639px) {
-  .main_list {
-    grid-template-columns: repeat(1, 1fr);
-  }
-}
+// @media (max-width: 639px) {
+//   .main_list {
+//     grid-template-columns: repeat(1, 1fr);
+//   }
+// }
