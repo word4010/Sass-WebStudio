@@ -3,15 +3,18 @@
   background-color: $header-bg-color;
   border-bottom: 1px solid #ececec;
   padding: 24px 0;
-}
 
-.header-container {
+
+  
+&-container {
   display: flex;
   align-items: center;
   justify-content: space-between;
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 15px;
+}
+
 }
 
 .logo {
@@ -23,10 +26,12 @@
   color: $accent-color;
   text-decoration: none;
   margin-right: 93px;
+
+  
+&-dark {
+  color: #000000;
 }
 
-.logo-dark {
-  color: #000000;
 }
 
 .nav-list {
