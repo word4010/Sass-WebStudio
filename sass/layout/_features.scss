@@ -1,5 +1,7 @@
+
 .features-section {
   background-color: $white-color;
+  @include section-padding; // Використовуємо міксин для стандартних відступів
   .features-title {
     font-weight: 700;
     font-size: 14px;
@@ -18,6 +20,7 @@
 }
 
 .features-list {
+  @extend %list-reset; // Застосовуємо плейсхолдер для скидання стилів списку
   display: flex;
   gap: 30px;
 }

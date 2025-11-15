@@ -1,21 +1,16 @@
 
 .what-we-do-section {
   padding-top: 0;
-  padding-bottom: 94px; /* Залишаємо відступ знизу, як у макеті */
+  @include section-padding(0, 94px); // Використовуємо міксин для відступів, задаючи 0 зверху
 }
 
 .section-title {
-  text-align: center;
-  font-size: 36px;
-  font-weight: 700;
-  margin-bottom: 50px;
+  @extend %section-title-base; // Використовуємо плейсхолдер для заголовка
 }
 
 .what-we-do-list {
+  @extend %list-reset; // Застосовуємо плейсхолдер для скидання стилів списку
   display: flex;
-  list-style: none;
-  padding: 0;
-  margin: 0;
   gap: 30px;
   justify-content: center;
 }
@@ -37,9 +32,7 @@
   width: 100%;
   height: 70px;
   background-color: rgba(47, 48, 58, 0.8);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  @include flex-center; // Застосовуємо міксин для центрування
 }
 
 .label-text {

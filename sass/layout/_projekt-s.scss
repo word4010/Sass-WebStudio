@@ -1,14 +1,13 @@
 
-
 .projekt_item {
   border: 1px solid #eeeeee;
-  transition: box-shadow 0.3s ease;
+  @include transition-default(box-shadow, 0.3s, ease);
   cursor: pointer;
 }
 
 .projekt_item:hover {
-  box-shadow: 1px 4px 6px 0 rgba(0, 0, 0, 0.16), 0 4px 4px 0 rgba(0, 0, 0, 0.06),
-    0 1px 1px 0 rgba(0, 0, 0, 0.12);
+  // Використовуємо плейсхолдер для тіні при наведенні
+  @extend %hover-box-shadow-project;
 }
 
 .project-thumb {
@@ -29,19 +28,19 @@
   width: 100%;
   height: 100%;
   background: rgba(33, 150, 243, 0.9);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  // Використовуємо міксин для центрування
+  @include flex-center;
   opacity: 0;
   transform: translateY(100%);
-  transition: transform 0.3s ease, opacity 0.3s ease;
+  @include transition-default(transform, 0.3s, ease);
+  @include transition-default(opacity, 0.3s, ease);
   padding: 24px;
 }
 
 .projekt_item:hover .overlay {
   opacity: 1;
   transform: translateY(0);
-  transition: 250ms  cubic-bezier(0.4, 0, 0.2, 1);
+  @include transition-default(all);
 }
 
 .overlay-text {

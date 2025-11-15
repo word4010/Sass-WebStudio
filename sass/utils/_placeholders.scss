@@ -1,0 +1,63 @@
+// Плейсхолдери для розширення (extend)
+
+// Скидання стилів списку (використовується для .main_list)
+%list-reset {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+// Стиль для візуально прихованих елементів
+%is-hidden {
+  display: none !important;
+}
+
+// Ефект підняття елемента при наведенні/фокусі (transform: translateY(-2px))
+%hover-translate-y-2 {
+  transform: translateY(-2px);
+  @include transition-default(transform);
+}
+
+// Ефект тіні для елемента проекту при наведенні
+%hover-box-shadow-project {
+  box-shadow: 1px 4px 6px 0 rgba(0, 0, 0, 0.16), 0 4px 4px 0 rgba(0, 0, 0, 0.06),
+    0 1px 1px 0 rgba(0, 0, 0, 0.12);
+  @include transition-default(box-shadow);
+}
+
+// Плейсхолдери для розширення (extend)
+
+// Скидання стилів списку (використовується для .main_list)
+%list-reset {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+// Стиль для візуально прихованих елементів
+%is-hidden {
+  display: none !important;
+}
+
+// Ефект підняття елемента при наведенні/фокусі (transform: translateY(-2px))
+%hover-translate-y-2 {
+  transform: translateY(-2px);
+  @include transition-default(transform);
+}
+
+// Ефект тіні для елемента проекту при наведенні
+%hover-box-shadow-project {
+  box-shadow: 1px 4px 6px 0 rgba(0, 0, 0, 0.16), 0 4px 4px 0 rgba(0, 0, 0, 0.06),
+    0 1px 1px 0 rgba(0, 0, 0, 0.12);
+  @include transition-default(box-shadow);
+}
+
+// Базовий стиль заголовка секції
+%section-title-base {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.16;
+  margin-bottom: 50px;
+  color: $primary-text-color; // Припускаємо, що це основний колір тексту
+}
